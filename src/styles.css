@@ -1,0 +1,11 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Nunito Sans', sans-serif; }
+[contenteditable]:focus { outline: 2px solid #D4A017; border-radius: 6px; }
+
+/* Show exclude button on photo card hover */
+.photo-card-hover:hover .exclude-btn {
+  opacity: 1 !important;
+}
+.photo-card-hover:hover {
+  border-color: #D4A017 !important;
+}
